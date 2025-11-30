@@ -1,0 +1,143 @@
+:root {
+  --primary: #4983db;
+  --success: #198754;
+  --light: #0da9bd45;
+  --dark: #212529;
+  --border-radius: 0.5rem;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #6181bc;
+  color: #333;
+  line-height: 1.6;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+.card-option {
+  transition: all 0.25s ease;
+  border: 2px solid #f6efef;
+  height: 100%;
+}
+
+.card-option:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-color: #0d6efd;
+}
+
+.card-option.selected {
+  border-color: var(--success) !important;
+  background-color: rgba(25, 135, 84, 0.05);
+}
+
+.card-option.selected .card-title {
+  color: var(--success) !important;
+}
+
+.btn {
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+}
+
+.btn-success {
+  background-color: var(--success);
+  border-color: var(--success);
+}
+
+.btn-success:hover {
+  background-color: #157347;
+  border-color: #146c43;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.form-control, .form-select {
+  border-radius: var(--border-radius);
+  padding: 0.45rem 0.75rem;
+  border: 1px solid #ced4da;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+.invalid-feedback {
+  font-size: 0.875rem;
+}
+
+.history-item {
+  transition: box-shadow 0.2s;
+}
+
+.history-item:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+
+footer {
+  background-color: #f1f3f5;
+}
+
+
+@media (max-width: 768px) {
+  .navbar-nav {
+    margin-top: 0.5rem;
+  }
+
+  .card-body {
+    padding: 1rem;
+  }
+
+  h1, h2, h3 {
+    font-size: 1.5rem;
+  }
+
+  .btn {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+
+  .d-grid .btn:last-child {
+    margin-bottom: 0;
+  }
+
+  .col-md-4 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
+@media (min-width: 769px) {
+  .btn-group-vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .btn-group-vertical .btn {
+    width: 100%;
+    margin-bottom: 0;
+  }
+}
+
+.alert {
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
